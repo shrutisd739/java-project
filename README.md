@@ -61,9 +61,9 @@ CSV Sample Data Format
 students.csv:
 
 id,regNo,fullName,email,dob
-s1,REG2025/001,Vedant Seth,vedant@example.com,2003-05-12
-s2,REG2025/002,Alice tiwari,alice@example.com,2004-02-01
-s3,REG2025/003,Bob Singh,bob@example.com,2003-09-10
+s1,REG2025/001,Shruti Deshmukh,shruti@example.com,2003-05-12
+s2,REG2025/002,Vidya Tiwar,vidya@example.com,2004-02-01
+s3,REG2025/003,Rohan Singh,rohan@example.com,2003-09-10
 
 courses.csv:
 
@@ -100,7 +100,7 @@ Classes not found – Verify src/ folder structure and package names.
 Empty exports/backup – Ensure data/test-data/ exists and CSV files are in the correct format.
 
 Author:
-Vedant Seth
-24BCE11450
+Shruti Deshmukh
+24BAI10552
 B.Tech, Computer Science, VIT Bhopal
 
